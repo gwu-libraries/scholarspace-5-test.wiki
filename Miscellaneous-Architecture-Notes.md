@@ -20,6 +20,8 @@ admin@example.com [individual user ID]
 
 A resource under embargo will have a link to an associated embargo object, recording the visibility and release date of the embargo.
 
+<img width="529" height="253" alt="Screenshot 2026-02-05 at 1 38 03 PM" src="https://github.com/user-attachments/assets/5129d718-b6f1-4f4c-898e-2e2f521d035b" />
+
 ### Basic Implementation
 
 In a nutshell, for both ACL's and embargoes, there is manager class that is used to apply an instance of an embargo or ACL model class to a resource (instance of a resource class, i.e., inheriting from `Hyrax::Resource`). 
