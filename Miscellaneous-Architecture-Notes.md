@@ -34,10 +34,10 @@ fileset.permission_manager.acl.permissions
 # Create a Permission instance to match the public group's read permission
 agent = "group/public"
 mode = :read
-permission = Hyrax::Permission.new(access_to: etd_2.id, mode: mode, agent: agent)
+permission = Hyrax::Permission.new(access_to: fileset.id, mode: mode, agent: agent)
 # Invoke the PermissionManager to delete this permission and save the updated ACL
-etd_2.permission_manager.acl.delete(permission)
-etd_2.permission_manager.acl.save
+fileset.permission_manager.acl.delete(permission)
+fileset.permission_manager.acl.save
 ```
 The following code adds an embargo to a FileSet (when run in the console).
 ```
