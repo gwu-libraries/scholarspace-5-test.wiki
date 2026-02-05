@@ -9,7 +9,12 @@ A place to document pieces of the app when we (finally) figure out how they work
 
 ### Fedora view
 
-Each Hyrax resource container (work, fileset) in Fedora has an attached ACL (access control list) container that records the list of agents that have access to the resource and their permitted modes of access. These agents consist of individual users (depositor, for instance) and/or groups. 
+Each Hyrax resource container (work, fileset) in Fedora has an attached AccessControl container that records the list of agents that have access to the resource and their permitted modes of access. These agents consist of individual users (depositor, for instance) and/or groups, plus one or more modes of access.
+
+<img width="820" height="456" alt="Screenshot 2026-02-05 at 1 45 09 PM" src="https://github.com/user-attachments/assets/2bbfa84e-0817-460a-a431-b1bf7bf746a8" />
+
+<img width="861" height="317" alt="Screenshot 2026-02-05 at 1 46 07 PM" src="https://github.com/user-attachments/assets/fb1eedd9-4ccc-40d1-aeb9-b0650ad5d22f" />
+
 
 For instance, a resource with `private` visibility in the app will have at most the `admin` group, in addition to individual user agents. A resource with `open` visibility will have the `public` group. These memberships are expressed by strings like the following:
 ```
